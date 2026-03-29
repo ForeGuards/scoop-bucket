@@ -1,0 +1,15 @@
+{
+    "version": "0.1.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/ForeGuards/dfir-cli/releases/download/v0.1.0/dfir-cli_0.1.0_windows_amd64.zip",
+            "bin": [
+                "dfir-cli.exe"
+            ],
+            "hash": "4c7b5e3afb5ec9ca0ab3d378a2ffe5b08d0df0bb3f8645d1da6b52478dff0d79"
+        }
+    },
+    "homepage": "https://dfir-lab.ch",
+    "license": "MIT",
+    "description": "DFIR Lab CLI — digital forensics and incident response toolkit"
+}
